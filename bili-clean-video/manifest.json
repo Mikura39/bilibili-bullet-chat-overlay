@@ -1,0 +1,19 @@
+{
+  "manifest_version": 3,
+  "name": "B站全屏弹幕",
+  "version": "0.7.1",
+  "description": "在单屏上配合小黄鸭 WGC，通过独立 Windows 窗口显示弹幕。",
+  "permissions": ["nativeMessaging", "storage"],
+  "host_permissions": ["https://api.bilibili.com/*"],
+  "background": { "service_worker": "background.js", "type": "module" },
+  "content_scripts": [{
+    "matches": ["https://www.bilibili.com/video/*", "https://www.bilibili.com/bangumi/play/*"],
+    "js": ["preferences.js", "quality.js", "content.js"],
+    "css": ["fullscreen.css"],
+    "run_at": "document_idle"
+  }]
+}
+
+
+
+
