@@ -1,0 +1,9 @@
+{
+    "path":  "C:\\Users\\tyy\\Downloads\\bili-clean-video\\native\\Overlay.exe",
+    "description":  "Bilibili danmaku overlay",
+    "name":  "com.bili_clean_video.danmaku",
+    "allowed_origins":  [
+                            "chrome-extension://eojkaopmdcnoibkcolfklfflecgilhao/"
+                        ],
+    "type":  "stdio"
+}
